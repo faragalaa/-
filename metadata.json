@@ -1,0 +1,8 @@
+{
+  "name": "Farag Chat",
+  "description": "فَرَج شات — Real-time Arabic (RTL) messaging, TikTok-style live voting rounds, AI Co-Pilot, and privacy vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
